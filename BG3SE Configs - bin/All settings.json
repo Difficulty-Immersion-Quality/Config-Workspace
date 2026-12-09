@@ -1,0 +1,37 @@
+{
+  "CreateConsole": true,
+  "DefaultToClientConsole": false,
+  "EnableLogging": false,
+  "LogCompile": true,
+  "LogFailedCompile": true,
+  "LogRuntime": true,
+  "ExtendStory": false,
+  "SendCrashReports": true,
+  "ForceCrashReporting": false,
+  "EnableDebugger": false,
+  "EnableLuaDebugger": false,
+  "DeveloperMode": true,
+  "ClearOnReset": true,
+  "EnableAchievements": true,
+  "DisableLauncher": false,
+  "DisableStoryPatching": false,
+  "DisableStoryCompilation": true,
+  "InsanityCheck": true,
+  "LocalMessagePassing": true,
+  "Optick": false,
+  "MergeVirtualTextures": false,
+
+  "DebuggerPort": 9999,
+  "LuaDebuggerPort": 9998,
+  "DebugFlags": 0,
+
+  "LogDirectory": "Big Fat Logs",
+  "LuaBuiltinResourceDirectory": "",
+  "CustomProfile": "",
+
+  "EnablePerfMessages": false,
+  "ProfilerLoadThresholdError": 50000,
+  "ProfilerLoadCallbackThresholdError": 50000,
+  "ProfilerCallbackThresholdError": 5000,
+  "ProfilerClientCallbackThresholdError": 2000
+}

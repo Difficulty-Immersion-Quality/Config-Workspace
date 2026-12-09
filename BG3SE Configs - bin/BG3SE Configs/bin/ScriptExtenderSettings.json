@@ -1,14 +1,14 @@
 {
-  "DeveloperMode": false,
+  "DeveloperMode": true,
   "CreateConsole": false,
   "EnableAchievements": true,
   "EnablePerfMessages": false,
   "LogFailedCompile": true,
-  "LogCompile": false,
+  "LogCompile": true,
   "LogDirectory": "Big Fat Logs",
-  "LogRuntime": false,
+  "LogRuntime": true,
   "DisableStoryMerge": true,
   "ClearOnReset": true,
-  "ShowPerfWarnings": true,
+  "ShowPerfWarnings": false,
   "InsanityCheck": true
 }
