@@ -1,7 +1,7 @@
 [rulegroup]
 name: DIQ
 description: DIQ consistency (Sailor > Luma > 5e > ATT > Various > Base)
-prefer: Target_BoomingBlade_5e, Target_BoomingBlade_Default, Target_BoomingBlade, Target_BoomingBlade_ClassSpell
+prefer: Target_BoomingBlade_5e, Target_BoomingBlade_Default, Target_BoomingBlade_ClassSpell, Target_BoomingBlade
 prefer: Shout_LHB_SEL_Druidcraft, Shout_Druidcraft, Target_Druidcraft
 prefer: Target_LHB_SEL_Frostbite, Target_Frostbite
 prefer: Target_LHB_SEL_Gust, Target_Gust
