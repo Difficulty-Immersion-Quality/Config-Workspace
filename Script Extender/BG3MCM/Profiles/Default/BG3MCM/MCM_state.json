@@ -1,0 +1,396 @@
+{
+    "UI": {
+        "Folders": {
+            "fld-1": {
+                "HiddenFromList": true,
+                "Name": "DO NOT TOUCH"
+            },
+            "fld-10": {
+                "Name": "CLASS STUFF"
+            },
+            "fld-11": {
+                "Name": "LIGHTING & PHOTO MODE"
+            },
+            "fld-12": {
+                "Name": "OTHER"
+            },
+            "fld-13": {
+                "Name": "QOL"
+            },
+            "fld-14": {
+                "Name": "UI & CAMERA"
+            },
+            "fld-2": {
+                "Name": "FOR USER CONFIGURATION"
+            },
+            "fld-4": {
+                "Name": "UTILITY",
+                "Pinned": true
+            },
+            "fld-5": {
+                "Name": "DISABLED"
+            },
+            "fld-6": {
+                "Name": "CHARACTER CUSOMISATION"
+            },
+            "fld-7": {
+                "Name": "AUTOMATION"
+            },
+            "fld-9": {
+                "Name": "COMBAT & DIFFICULTY"
+            },
+            "suggested:uaps": {
+                "HiddenFromList": true,
+                "Name": "UAP NOT WAP",
+                "Suggested": "UAPs"
+            }
+        },
+        "Mods": {
+            "0133ef9e-932b-4c78-ae1c-2c595acec213": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "01b8caa6-0ee8-4817-ad4f-bf17541c07c5": {
+                "Folder": "fld-13",
+                "HiddenFromList": false
+            },
+            "032adbeb-3152-4b1e-a21b-605d258aab78": {
+                "Folder": "fld-12",
+                "HiddenFromList": false
+            },
+            "0408bb4a-fbb8-454f-9878-0e9dc0c92039": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "09de17cb-4935-47db-a927-80503712c383": {
+                "Folder": "fld-12",
+                "HiddenFromList": false
+            },
+            "0af8a272-88aa-c345-e4f6-8b60194c76e5": {
+                "Folder": "fld-11",
+                "HiddenFromList": false
+            },
+            "0c692104-c83f-48b8-9fcd-ca7e33be5098": {
+                "Folder": "fld-1",
+                "HiddenFromList": false
+            },
+            "0c8bb2e9-aa96-4de7-b793-a733d68ee6f0": {
+                "Folder": "fld-13",
+                "HiddenFromList": false
+            },
+            "15230bba-a3ab-4352-92f6-1c4c86d2a1e3": {
+                "Folder": "fld-5",
+                "HiddenFromList": false
+            },
+            "163484d1-8511-4a95-8061-1ede8838b28b": {
+                "Folder": "fld-4",
+                "HiddenFromList": false
+            },
+            "163a16e7-7e92-475d-a979-24de44fdd9d1": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "16b5fbb6-72fe-4a08-814a-87a9fc0b14bc": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "1a46087f-d926-4a4e-ac55-49058ced5618": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "1b215646-6200-451a-9c4a-b21406f69edd": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "1c132ec4-4cd2-4c40-aeb9-ff6ee0467da8": {
+                "Folder": "fld-7",
+                "HiddenFromList": false
+            },
+            "1ea9eba9-5cc8-4c1f-9032-f9087f9b414c": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "1fe3dfe1-1a4d-4677-a2dd-9dcae0d704eb": {
+                "Folder": "fld-5",
+                "HiddenFromList": false
+            },
+            "227b61c2-e6ee-4d71-906e-c941b4211345": {
+                "Folder": "fld-12",
+                "HiddenFromList": false
+            },
+            "23bdda0c-a671-498f-89f5-a69e8d3a4b52": {
+                "Folder": "fld-5",
+                "HiddenFromList": false
+            },
+            "2b9e05c8-d15a-3ac2-7237-6aa263f1dceb": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "310ba0c7-374e-4e56-8c42-b7c7ad3a38b0": {
+                "Folder": "fld-13",
+                "HiddenFromList": false
+            },
+            "351907c1-9fb8-4ce5-815e-54d8cf438af4": {
+                "Folder": "fld-12",
+                "HiddenFromList": false
+            },
+            "458dfb5a-111c-4d04-b9be-6c1ef61d8d16": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "45963092-e2d4-44d4-bd29-d10ba8db0aae": {
+                "Folder": "fld-7",
+                "HiddenFromList": false
+            },
+            "46d64b8d-41cb-424a-9960-1c19309271a0": {
+                "Folder": "fld-7",
+                "HiddenFromList": false
+            },
+            "4cdef21a-8744-4a02-b804-679fa4ebd118": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "4d5d0f12-090c-468c-b3f7-3a6be799fd43": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "4d7bfe95-4c03-408a-80b4-d79729ef98d8": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "4fa17abe-993c-4e7e-ab2a-e7370b166ac9": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "5442c1bf-c118-48bc-87f1-c90bcc024b1c": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "55405288-7f36-4086-81a0-e70cefec52d7": {
+                "Folder": "fld-14",
+                "HiddenFromList": false
+            },
+            "5b127407-1697-4c6b-986f-15fed6415375": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "5b5ad5b6-ce37-4a63-8dea-a1fee4cee156": {
+                "Folder": "fld-4",
+                "HiddenFromList": false
+            },
+            "5fa193de-bedb-4303-af32-f2199193776c": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "60b23938-fd04-44c9-ac0c-9d68bf030901": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "6160e70e-9310-4a81-adb5-3411ac823eb6": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "65e55feb-aada-4fec-821f-7d913e9b4d82": {
+                "Folder": "fld-12",
+                "HiddenFromList": false
+            },
+            "677bbf38-2958-468a-85d4-7d30df553ea7": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "67ec0864-2d7a-462b-9601-352e37ef70df": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "682e9bdc-9887-4de7-a6f8-a21ef2b8290c": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "6aa50183-bce4-576e-749f-3a2c60233b09": {
+                "Folder": "fld-11",
+                "HiddenFromList": false
+            },
+            "6b8a9298-e0bc-402c-b8e9-5c1a5fa556a1": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "708a30d3-60b8-4241-87b9-9c44cfc10712": {
+                "Folder": "suggested:uaps",
+                "HiddenFromList": false
+            },
+            "7429b169-5e11-4d31-9db3-b1285df2d191": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "7a526492-f5f4-44a0-ab25-ddcc4c6c1e7e": {
+                "Folder": "fld-5",
+                "HiddenFromList": false
+            },
+            "7a671e11-7692-463b-a873-c4353743db2d": {
+                "Folder": "fld-4",
+                "HiddenFromList": false
+            },
+            "81ef5a68-3e3f-41d4-9d09-c547ac4d1649": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "84958e84-fd62-474f-bd1f-cbabc132c4b3": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "84b2cdba-ad21-4d8c-97d6-c09b95a6d9b4": {
+                "Folder": "fld-4",
+                "HiddenFromList": false
+            },
+            "84cd1b1b-6c34-41fd-8f5f-a1739f0a3d8b": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "85a85b03-5dd1-458e-8de9-f70808dda834": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "863ed0c4-df37-4734-8d50-76571e13c85d": {
+                "Folder": "fld-14",
+                "HiddenFromList": false
+            },
+            "8fad7794-8286-4361-b7b7-2e59f0e5c484": {
+                "Folder": "fld-12",
+                "HiddenFromList": false
+            },
+            "96bc14a7-733e-4bea-859d-3695d745efc1": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "972dab31-891d-4ca6-ab84-bcdbf21b3634": {
+                "Folder": "fld-13",
+                "HiddenFromList": false
+            },
+            "a17a3a3d-5c16-404a-910a-68ae9e47f247": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "a2c4b0fc-e745-41df-81b7-fa53950d86a0": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            },
+            "a7284012-f754-487c-b00c-0f83e9f42bec": {
+                "Folder": "fld-4",
+                "HiddenFromList": false
+            },
+            "ab8a6baa-c231-4365-801e-617d1b94ee9a": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "b162762e-a791-4a4a-a894-7772ada387dd": {
+                "Folder": "fld-13",
+                "HiddenFromList": false
+            },
+            "b1d32a88-1bfd-4714-b1d6-6bd55055d6bd": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "b1f292a4-f484-4631-8c58-532b53fd1c11": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "b3ba01c6-b385-416f-9bbe-7ad7f6a256f0": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "b4b089c2-a627-4dfc-8b15-739c818895c7": {
+                "Folder": "fld-11",
+                "HiddenFromList": false
+            },
+            "b5dda74a-5a2d-49d5-9d19-df2d6788d1e6": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "bbf9c3ca-bbbb-40fd-9aa9-aa90b72f67aa": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "c72d9f6a-a6e4-48b1-98c0-0ecdc7c31cf7": {
+                "Folder": "fld-7",
+                "HiddenFromList": false
+            },
+            "c8534231-db17-4c1c-ae43-f7d7e9032c19": {
+                "Folder": "fld-4",
+                "HiddenFromList": false
+            },
+            "c85a6935-a9a3-4203-83a6-c474a1d893a9": {
+                "Folder": "fld-14",
+                "HiddenFromList": false
+            },
+            "cab43dc3-386a-4a6f-be00-3721b55ee603": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "cabed99e-5db6-4f0d-a69f-d49e8a20e663": {
+                "Folder": "fld-7",
+                "HiddenFromList": false
+            },
+            "cdd358fc-54af-4445-89cc-9f66e9bf4976": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "d4fd8871-1593-4099-900e-b47fedc91578": {
+                "Folder": "fld-9",
+                "HiddenFromList": false
+            },
+            "d686bf9f-7f11-4da8-8ed1-4e17a2256988": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "d7119baf-4001-4f3a-9dca-ca06f8565e78": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "df8b9877-5662-4411-9d08-9ee2ec4d8d9e": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "e49ba956-192e-451f-8dde-9c1299ec8881": {
+                "Folder": "fld-7",
+                "HiddenFromList": false
+            },
+            "ef97b68c-d884-4239-bafe-74293e24aea4": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "f0a0f197-8b85-438c-9a71-a9d76d0e9d70": {
+                "Folder": false,
+                "HiddenFromList": false
+            },
+            "f88dd498-f085-433d-b8ee-10b7f5aa0ef7": {
+                "Folder": "fld-6",
+                "HiddenFromList": false
+            },
+            "f9e0b029-06e0-4ddd-9243-471785486532": {
+                "Folder": "fld-2",
+                "HiddenFromList": false
+            },
+            "fb5f528d-4d48-4bf2-a668-2274d3cfba96": {
+                "Folder": "fld-10",
+                "HiddenFromList": false
+            }
+        },
+        "NextFolder": 15,
+        "Order": {
+            "Main": [
+                "fld-14",
+                "fld-13",
+                "fld-12",
+                "fld-11",
+                "fld-10",
+                "fld-9",
+                "fld-7",
+                "fld-6",
+                "fld-5",
+                "fld-4",
+                "fld-2",
+                "fld-1"
+            ]
+        }
+    }
+}

@@ -1,0 +1,198 @@
+{
+    "ModListPreferences": {
+        "CollapsedFolders": {
+            "fld-1": true,
+            "fld-10": true,
+            "fld-11": true,
+            "fld-12": true,
+            "fld-13": true,
+            "fld-14": true,
+            "fld-2": true,
+            "fld-5": true,
+            "fld-6": true,
+            "fld-7": true,
+            "fld-9": true
+        },
+        "Usage": {
+            "Mods": {
+                "01b8caa6-0ee8-4817-ad4f-bf17541c07c5": {
+                    "Count": 2,
+                    "Last": 64
+                },
+                "032adbeb-3152-4b1e-a21b-605d258aab78": {
+                    "Count": 1,
+                    "Last": 24
+                },
+                "0408bb4a-fbb8-454f-9878-0e9dc0c92039": {
+                    "Count": 2,
+                    "Last": 50
+                },
+                "09de17cb-4935-47db-a927-80503712c383": {
+                    "Count": 2,
+                    "Last": 68
+                },
+                "0af8a272-88aa-c345-e4f6-8b60194c76e5": {
+                    "Count": 1,
+                    "Last": 32
+                },
+                "0c692104-c83f-48b8-9fcd-ca7e33be5098": {
+                    "Count": 2,
+                    "Last": 69
+                },
+                "15230bba-a3ab-4352-92f6-1c4c86d2a1e3": {
+                    "Count": 2,
+                    "Last": 106
+                },
+                "163484d1-8511-4a95-8061-1ede8838b28b": {
+                    "Count": 4,
+                    "Last": 109
+                },
+                "163a16e7-7e92-475d-a979-24de44fdd9d1": {
+                    "Count": 2,
+                    "Last": 96
+                },
+                "1a46087f-d926-4a4e-ac55-49058ced5618": {
+                    "Count": 1,
+                    "Last": 30
+                },
+                "1b215646-6200-451a-9c4a-b21406f69edd": {
+                    "Count": 16,
+                    "Last": 103
+                },
+                "1c132ec4-4cd2-4c40-aeb9-ff6ee0467da8": {
+                    "Count": 1,
+                    "Last": 25
+                },
+                "1ea9eba9-5cc8-4c1f-9032-f9087f9b414c": {
+                    "Count": 1,
+                    "Last": 84
+                },
+                "1fe3dfe1-1a4d-4677-a2dd-9dcae0d704eb": {
+                    "Count": 2,
+                    "Last": 107
+                },
+                "23bdda0c-a671-498f-89f5-a69e8d3a4b52": {
+                    "Count": 2,
+                    "Last": 105
+                },
+                "2b9e05c8-d15a-3ac2-7237-6aa263f1dceb": {
+                    "Count": 1,
+                    "Last": 16
+                },
+                "310ba0c7-374e-4e56-8c42-b7c7ad3a38b0": {
+                    "Count": 2,
+                    "Last": 61
+                },
+                "351907c1-9fb8-4ce5-815e-54d8cf438af4": {
+                    "Count": 3,
+                    "Last": 66
+                },
+                "45963092-e2d4-44d4-bd29-d10ba8db0aae": {
+                    "Count": 3,
+                    "Last": 29
+                },
+                "46d64b8d-41cb-424a-9960-1c19309271a0": {
+                    "Count": 1,
+                    "Last": 28
+                },
+                "4cdef21a-8744-4a02-b804-679fa4ebd118": {
+                    "Count": 1,
+                    "Last": 36
+                },
+                "4fa17abe-993c-4e7e-ab2a-e7370b166ac9": {
+                    "Count": 2,
+                    "Last": 21
+                },
+                "5442c1bf-c118-48bc-87f1-c90bcc024b1c": {
+                    "Count": 1,
+                    "Last": 48
+                },
+                "55405288-7f36-4086-81a0-e70cefec52d7": {
+                    "Count": 1,
+                    "Last": 62
+                },
+                "5b5ad5b6-ce37-4a63-8dea-a1fee4cee156": {
+                    "Count": 22,
+                    "Last": 113
+                },
+                "6160e70e-9310-4a81-adb5-3411ac823eb6": {
+                    "Count": 1,
+                    "Last": 15
+                },
+                "65e55feb-aada-4fec-821f-7d913e9b4d82": {
+                    "Count": 2,
+                    "Last": 23
+                },
+                "7429b169-5e11-4d31-9db3-b1285df2d191": {
+                    "Count": 1,
+                    "Last": 2
+                },
+                "7a526492-f5f4-44a0-ab25-ddcc4c6c1e7e": {
+                    "Count": 2,
+                    "Last": 108
+                },
+                "7a671e11-7692-463b-a873-c4353743db2d": {
+                    "Count": 3,
+                    "Last": 111
+                },
+                "84cd1b1b-6c34-41fd-8f5f-a1739f0a3d8b": {
+                    "Count": 1,
+                    "Last": 3
+                },
+                "863ed0c4-df37-4734-8d50-76571e13c85d": {
+                    "Count": 1,
+                    "Last": 53
+                },
+                "96bc14a7-733e-4bea-859d-3695d745efc1": {
+                    "Count": 1,
+                    "Last": 59
+                },
+                "a17a3a3d-5c16-404a-910a-68ae9e47f247": {
+                    "Count": 1,
+                    "Last": 46
+                },
+                "ab8a6baa-c231-4365-801e-617d1b94ee9a": {
+                    "Count": 3,
+                    "Last": 47
+                },
+                "b162762e-a791-4a4a-a894-7772ada387dd": {
+                    "Count": 2,
+                    "Last": 65
+                },
+                "b5dda74a-5a2d-49d5-9d19-df2d6788d1e6": {
+                    "Count": 1,
+                    "Last": 4
+                },
+                "bbf9c3ca-bbbb-40fd-9aa9-aa90b72f67aa": {
+                    "Count": 2,
+                    "Last": 18
+                },
+                "c8534231-db17-4c1c-ae43-f7d7e9032c19": {
+                    "Count": 7,
+                    "Last": 112
+                },
+                "c85a6935-a9a3-4203-83a6-c474a1d893a9": {
+                    "Count": 2,
+                    "Last": 67
+                },
+                "cabed99e-5db6-4f0d-a69f-d49e8a20e663": {
+                    "Count": 1,
+                    "Last": 26
+                },
+                "cdd358fc-54af-4445-89cc-9f66e9bf4976": {
+                    "Count": 1,
+                    "Last": 58
+                },
+                "ef97b68c-d884-4239-bafe-74293e24aea4": {
+                    "Count": 1,
+                    "Last": 22
+                },
+                "f9e0b029-06e0-4ddd-9243-471785486532": {
+                    "Count": 2,
+                    "Last": 63
+                }
+            },
+            "Sequence": 113
+        }
+    }
+}
