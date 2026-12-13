@@ -54,3 +54,9 @@ prefer: Shout_SailorCat_Wish, Shout_Wish
 prefer: Shout_ShadowBlade_Class, Shout_ShadowBlade
 prefer: Target_MindWhip, Target_TashasMindWhip
 prefer: Zone_CausticBrew, Zone_TashasCausticBrew
+
+[rulegroup]
+name: AddArcaneEyeToSecrets
+description: remove this rule if you remove 5eSpells
+add: Target_ArcaneEye
+spell_list: 858d4322-9e9f-4aa4-aada-9c68835dc6fe,c935609e-7e1d-46cb-b4aa-21e35e7939a8,95f80109-32b7-43f8-a99a-7ee2286a993a,cd83187f-c886-45c2-be81-34083981f240
