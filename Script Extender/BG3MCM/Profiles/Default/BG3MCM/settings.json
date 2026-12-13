@@ -65,19 +65,24 @@
     },
     "window": {
         "advanced_settings": {
-            "hide_main_menu_mcm_button": false
+            "hide_game_menu_mcm_button": false,
+            "hide_main_menu_mcm_button": false,
+            "reposition_window_if_out_of_bounds": true
         },
         "interface_preferences": {
             "font_size": "Small",
             "font_style_all_mods": true,
-            "open_on_start": false,
-            "restore_last_page": true,
-            "restore_last_subtab": true,
+            "ignore_localization": false,
             "typeface": "",
             "window_opacity": 0.8500000238418579
         },
         "multiplayer_settings": {
             "host-only_mode": false
+        },
+        "restoration": {
+            "open_on_start": false,
+            "restore_last_page": true,
+            "restore_last_subtab": true
         },
         "window_behavior": {
             "close_mcm_keybinding": {
@@ -88,7 +93,6 @@
                     "ModifierKeys": []
                 }
             },
-            "reposition_window_if_out_of_bounds": true,
             "toggle_detached_with_main": true,
             "toggle_mcm_keybinding": {
                 "AllowConflict": false,

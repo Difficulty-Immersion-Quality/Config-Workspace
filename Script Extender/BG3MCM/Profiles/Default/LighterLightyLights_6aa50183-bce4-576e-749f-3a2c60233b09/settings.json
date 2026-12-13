@@ -1,6 +1,12 @@
 {
     "LightyLights-main": {
         "general_settings": {
+            "ll_add_bone": {
+                "Keyboard": {
+                    "Key": "",
+                    "ModifierKeys": []
+                }
+            },
             "ll_beam": {
                 "AllowConflict": false,
                 "Enabled": false,
@@ -37,6 +43,12 @@
                     "ModifierKeys": [
                         "LSHIFT"
                     ]
+                }
+            },
+            "ll_cycle_bone_gizmo": {
+                "Keyboard": {
+                    "Key": "",
+                    "ModifierKeys": []
                 }
             },
             "ll_dummy_popup": {
@@ -127,6 +139,12 @@
                     "ModifierKeys": [
                         "LAlt"
                     ]
+                }
+            },
+            "ll_select_bone": {
+                "Keyboard": {
+                    "Key": "",
+                    "ModifierKeys": []
                 }
             },
             "ll_select_item_main": {
